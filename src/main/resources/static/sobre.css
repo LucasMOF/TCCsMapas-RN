@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho */
+.navbar {
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-brand h1 {
+    font-size: 1.4rem;
+    color: #f8fafc;
+    font-weight: 700;
+}
+
+.nav-brand span {
+    color: #38bdf8;
+}
+
+.btn-voltar {
+    background-color: #334155;
+    color: #f8fafc;
+    text-decoration: none;
+    padding: 0.55rem 1.1rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.btn-voltar:hover {
+    background-color: #475569;
+}
+
+/* Conteúdo Principal */
+.container {
+    max-width: 960px;
+    width: 100%;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    flex: 1;
+}
+
+.card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.card h2 {
+    color: #38bdf8;
+    font-size: 1.45rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 0.6rem;
+}
+
+.hero-section p {
+    margin-bottom: 0.9rem;
+    color: #cbd5e1;
+    font-size: 1.02rem;
+}
+
+.hero-section p:last-child {
+    margin-bottom: 0;
+}
+
+/* Grid de Funcionalidades */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.2rem;
+}
+
+.feature-item {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 1.25rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-2px);
+    border-color: #38bdf8;
+}
+
+.feature-item h3 {
+    color: #f8fafc;
+    font-size: 1.05rem;
+    margin-bottom: 0.6rem;
+}
+
+.feature-item p {
+    color: #94a3b8;
+    font-size: 0.92rem;
+}
+
+/* Equipe e Contato */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin: 1.25rem 0;
+}
+
+.team-card {
+    background-color: #0f172a;
+    border-left: 4px solid #38bdf8;
+    padding: 1rem 1.25rem;
+    border-radius: 6px;
+}
+
+.team-card h3 {
+    color: #f8fafc;
+    font-size: 1.1rem;
+}
+
+.team-card .role {
+    color: #38bdf8;
+    font-size: 0.88rem;
+    font-weight: 500;
+    margin-top: 0.2rem;
+}
+
+.team-card .institution {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    margin-top: 0.2rem;
+}
+
+.contact-box {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 1.4rem;
+    margin-top: 1.2rem;
+}
+
+.contact-box h3 {
+    color: #f8fafc;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-box p {
+    color: #cbd5e1;
+    font-size: 0.94rem;
+    margin-bottom: 1rem;
+}
+
+.btn-contato {
+    display: inline-block;
+    background-color: #0284c7;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.65rem 1.25rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn-contato:hover {
+    background-color: #0369a1;
+}
+
+/* Rodapé */
+.footer {
+    text-align: center;
+    padding: 1.25rem;
+    background-color: #1e293b;
+    border-top: 1px solid #334155;
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0.9rem 1rem;
+    }
+
+    .card {
+        padding: 1.4rem;
+    }
+}
